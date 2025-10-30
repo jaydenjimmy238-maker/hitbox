@@ -11,8 +11,8 @@
 
 local ScreenGui = Instance.new("ScreenGui")
 local Aimlock = Instance.new("Frame")
-local HITBOXSCRIPT = Instance.new("TextLabel")
-local HITBOX EXPANDER = Instance.new("TextButton")
+local TANQRSCRIPT = Instance.new("TextLabel")
+local TANQRAIM = Instance.new("TextButton")
 local PurpleTeam = Instance.new("TextButton")
 local ImageLabel = Instance.new("ImageLabel")
 local TextLabel = Instance.new("TextLabel")
@@ -40,13 +40,13 @@ TANQRSCRIPT.TextScaled = true
 TANQRSCRIPT.TextSize = 14.000
 TANQRSCRIPT.TextWrapped = true
 
-TANQRAIM.Name = "HITBOX EXPANDER"
+TANQRAIM.Name = "TANQR AIM"
 TANQRAIM.Parent = Aimlock
 TANQRAIM.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 TANQRAIM.Position = UDim2.new(0.0221923646, 0, 0.280032873, 0)
 TANQRAIM.Size = UDim2.new(0, 162, 0, 46)
 TANQRAIM.Font = Enum.Font.Bangers
-TANQRAIM.Text = "hitbox expander"
+TANQRAIM.Text = "Tanqr Aim"
 TANQRAIM.TextColor3 = Color3.fromRGB(85, 255, 255)
 TANQRAIM.TextScaled = true
 TANQRAIM.TextSize = 14.000
